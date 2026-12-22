@@ -153,4 +153,528 @@
       margin-bottom: 6px;
     }
 
-    .box-sub
+    .box-sub {
+      font-size: 0.72rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: rgba(253, 246, 233, 0.85);
+    }
+
+    .tap-hint {
+      margin-top: 28px;
+      padding: 10px 24px;
+      border: 1px solid rgba(243, 217, 130, 0.65);
+      border-radius: 999px;
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      animation: pulseHint 2s infinite ease-in-out;
+      cursor: pointer;
+    }
+
+    @keyframes pulseHint {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50% { transform: scale(1.05); opacity: 1; }
+    }
+
+    /* ================= MAIN INVITE ================= */
+    #main-content {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+
+    #main-content.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating music toggle */
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 500;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: var(--maroon);
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 28px 20px 36px;
+      text-align: center;
+      background:
+        radial-gradient(circle at top, rgba(217, 119, 6, 0.12), transparent 60%),
+        linear-gradient(180deg, #fffaf0 0%, #f9ecd2 100%);
+    }
+
+    .mantra-top {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--maroon);
+      letter-spacing: 1.5px;
+      margin-bottom: 6px;
+    }
+
+    .invite-eyebrow {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--peacock);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    /* Wada-style cusped arch photo frame */
+    .arch-wrapper {
+      position: relative;
+      width: 268px;
+      height: 340px;
+      margin: 0 auto 24px;
+      padding: 8px;
+      background: linear-gradient(145deg, var(--gold-light), var(--gold), #9a7418);
+      border-radius: 140px 140px 14px 14px;
+      box-shadow: 0 18px 34px rgba(94, 17, 32, 0.25);
+    }
+
+    .arch-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 132px 132px 10px 10px;
+      overflow: hidden;
+      background: var(--maroon-dark);
+      border: 2px solid rgba(255, 250, 240, 0.7);
+    }
+
+    .arch-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      animation: slowZoom 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes slowZoom {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.06); }
+    }
+
+    .couple-names {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.7rem;
+      color: var(--maroon);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .amp {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.9rem;
+      color: var(--saffron);
+      display: block;
+      line-height: 1;
+      margin: 2px 0;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      line-height: 1.5;
+    }
+
+    /* Lotus divider */
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 22px auto;
+      max-width: 240px;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .divider span {
+      color: var(--maroon);
+      font-size: 1.05rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: 26px 20px;
+      text-align: center;
+    }
+
+    .section-card {
+      background: var(--ivory-card);
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      border-radius: 18px;
+      padding: 24px 18px;
+      box-shadow: 0 10px 26px rgba(94, 17, 32, 0.08);
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--maroon);
+      margin-bottom: 8px;
+    }
+
+    .date-highlight {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--peacock);
+      margin: 10px 0 4px;
+    }
+
+    .time-highlight {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--saffron);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    /* Countdown */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .count-box {
+      background: var(--maroon);
+      color: var(--gold-light);
+      border-radius: 12px;
+      padding: 12px 4px;
+      border: 1px solid var(--gold);
+    }
+
+    .count-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .count-label {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--ivory);
+      margin-top: 3px;
+    }
+
+    /* Action buttons */
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--maroon), #7c182c);
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 8px 18px rgba(94, 17, 32, 0.28);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--peacock);
+      border: 1.5px solid var(--peacock);
+    }
+
+    /* Footer */
+    .footer {
+      padding: 28px 20px 44px;
+      text-align: center;
+      background: linear-gradient(180deg, var(--ivory) 0%, #f4e2c1 100%);
+    }
+
+    .footer-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .footer-sign {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--maroon);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= OPENING COVER ================= -->
+  <div id="cover-overlay">
+    <div class="cover-mantra">॥ श्री गणेशाय नमः ॥</div>
+    <div class="keepsake-box" onclick="openInvitation()">
+      <div class="box-inner-border"></div>
+      <div class="ganesh-emblem">ॐ</div>
+      <div class="box-title">Rushikesh<br>&amp;<br>Mansi</div>
+      <div class="box-sub" style="margin-top:10px;">Engagement Invitation</div>
+    </div>
+    <div class="tap-hint" onclick="openInvitation()">Tap to Open</div>
+  </div>
+
+  <!-- ================= MAIN INVITATION ================= -->
+  <div class="app-shell" id="main-content">
+    <div class="temple-border"></div>
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="mantra-top">॥ श्री गणेशाय नमः ॥</div>
+      <div class="invite-eyebrow">You Are Cordially Invited</div>
+
+      <div class="arch-wrapper">
+        <div class="arch-inner">
+          <img id="couple-photo" src="couple.png.JPG" alt="Rushikesh Sapkal and Mansi Deshmukh" />
+        </div>
+      </div>
+
+      <h1 class="couple-names">
+        Rushikesh Sapkal
+        <span class="amp">&amp;</span>
+        Mansi Deshmukh
+      </h1>
+      <p class="hero-subtitle">
+        With the blessings of our families, we joyfully invite you to celebrate our Engagement Ceremony.
+      </p>
+    </header>
+
+    <div class="divider"><span>❖</span></div>
+
+    <!-- Date & Countdown -->
+    <section class="section">
+      <div class="section-card">
+        <h2 class="section-title">Save the Date</h2>
+        <div class="date-highlight">Sunday, 27th December 2026</div>
+        <div class="time-highlight">11:00 AM Onwards</div>
+
+        <div class="countdown-grid" id="countdown">
+          <div class="count-box">
+            <div class="count-num" id="cd-days">00</div>
+            <div class="count-label">Days</div>
+          </div>
+          <div class="count-box">
+            <div class="count-num" id="cd-hours">00</div>
+            <div class="count-label">Hours</div>
+          </div>
+          <div class="count-box">
+            <div class="count-num" id="cd-mins">00</div>
+            <div class="count-label">Mins</div>
+          </div>
+          <div class="count-box">
+            <div class="count-num" id="cd-secs">00</div>
+            <div class="count-label">Secs</div>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <a
+            href="https://maps.app.goo.gl/orA3L4Dn2RjSgm9QA?g_st=iw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            📍 Open Venue Location
+          </a>
+          <button type="button" class="btn btn-secondary" onclick="downloadICS()">
+            📅 Add to Calendar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="divider"><span>❖</span></div>
+      <p class="footer-quote">Your presence and blessings mean the world to us.</p>
+      <div class="footer-sign">Rushikesh &amp; Mansi</div>
+    </footer>
+
+    <div class="temple-border"></div>
+  </div>
+
+  <!-- Floating Music Toggle -->
+  <button class="music-btn" id="music-toggle" onclick="toggleMusic()" aria-label="Toggle music">
+    ♪
+  </button>
+
+  <script>
+    const VENUE_URL = "https://maps.app.goo.gl/orA3L4Dn2RjSgm9QA?g_st=iw";
+    // Target: 27 December 2026, 11:00 AM IST (+05:30)
+    const EVENT_TIME = new Date("2026-12-27T11:00:00+05:30").getTime();
+
+    // Soft ambient chimes using Web Audio API (no external MP3 needed)
+    let audioCtx = null;
+    let chimeInterval = null;
+    let isPlaying = false;
+
+    function playChimeNote(freq, duration) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.15);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    }
+
+    function startMusic() {
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+        const notes = [261.63, 293.66, 329.63, 392.0, 440.0, 523.25];
+        let step = 0;
+        if (chimeInterval) clearInterval(chimeInterval);
+        playChimeNote(notes[0], 2.5);
+        chimeInterval = setInterval(() => {
+          step = (step + 1) % notes.length;
+          playChimeNote(notes[step], 2.8);
+        }, 1800);
+        isPlaying = true;
+        document.getElementById("music-toggle").textContent = "♪";
+      } catch (e) {
+        console.warn("Audio not available:", e);
+      }
+    }
+
+    function stopMusic() {
+      if (chimeInterval) {
+        clearInterval(chimeInterval);
+        chimeInterval = null;
+      }
+      isPlaying = false;
+      document.getElementById("music-toggle").textContent = "✕";
+    }
+
+    function toggleMusic() {
+      if (isPlaying) {
+        stopMusic();
+      } else {
+        startMusic();
+      }
+    }
+
+    // Open invitation
+    function openInvitation() {
+      const overlay = document.getElementById("cover-overlay");
+      const main = document.getElementById("main-content");
+      overlay.classList.add("opening");
+      setTimeout(() => {
+        overlay.classList.add("opened");
+        main.classList.add("visible");
+      }, 450);
+      startMusic();
+    }
+
+    // Countdown timer
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, EVENT_TIME - now);
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Download .ics calendar file
+    function downloadICS() {
+      const icsContent = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Rushikesh and Mansi//Engagement//EN",
+        "BEGIN:VEVENT",
+        "DTSTART:20261227T053000Z",
+        "DTEND:20261227T093000Z",
+        "SUMMARY:Engagement Ceremony - Rushikesh & Mansi",
+        "DESCRIPTION:Engagement celebration of Rushikesh Sapkal & Mansi Deshmukh. Venue: " + VENUE_URL,
+        "LOCATION:" + VENUE_URL,
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Rushikesh-Mansi-Engagement.ics";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
